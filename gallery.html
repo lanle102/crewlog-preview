@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>CrewLog — Bộ màn hình iPhone</title>
+<style>
+@font-face {
+  font-family: "Inter";
+  src: url("/usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: block;
+}
+@page { size: A4 portrait; margin: 10mm 10mm 11mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  background: #0A0A0B;
+  color: #fff;
+  font-family: Inter, -apple-system, "Be Vietnam Pro", sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.cover, .page {
+  width: 190mm;
+  min-height: 276mm;
+  height: 276mm;
+  page-break-after: always;
+  break-after: page;
+  position: relative;
+  overflow: hidden;
+}
+.cover {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 26mm 6mm 14mm;
+  background:
+    radial-gradient(120% 70% at 0% 0%, rgba(255,107,74,0.35), transparent 55%),
+    radial-gradient(90% 50% at 100% 20%, rgba(214,45,159,0.22), transparent 50%),
+    #0A0A0B;
+}
+.wm {
+  font-size: 54px; font-weight: 800; letter-spacing: -1.8px; line-height: 1;
+  background: linear-gradient(135deg, #FF6B4A 0%, #FF2E74 55%, #D62D9F 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.sub { font-size: 20px; font-weight: 600; color: rgba(235,235,245,0.8); margin-top: 10px; }
+.meta { font-size: 13px; color: rgba(235,235,245,0.55); line-height: 1.65; margin-top: 18px; }
+.foot { font-size: 11px; color: rgba(235,235,245,0.4); }
+.sec-h {
+  font-size: 14px; font-weight: 700;
+  margin: 0 0 6mm;
+  padding-bottom: 3mm;
+  border-bottom: 0.7px solid rgba(255,59,107,0.4);
+}
+.sec-h span { color: #FF3B6B; font-weight: 600; font-size: 11px; margin-left: 8px; }
+.sec-cont { color: rgba(235,235,245,0.4); font-size: 11px; font-weight: 600; margin: 0 0 5mm; border: 0; padding: 0; }
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 10mm;
+  row-gap: 6mm;
+  justify-items: center;
+}
+.item { text-align: center; width: 54mm; }
+.item img {
+  width: 54mm;
+  height: auto;
+  border-radius: 5px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+  background: #000;
+  display: block;
+}
+.cap {
+  margin-top: 2.2mm;
+  font-size: 9.5px;
+  font-weight: 600;
+  color: rgba(235,235,245,0.7);
+  letter-spacing: -0.1px;
+}
+.item.land { width: 190mm; }
+.item.land img { width: 190mm; }
+.pgno {
+  position: absolute; bottom: 1mm; right: 0;
+  font-size: 9px; color: rgba(235,235,245,0.35);
+}
+</style>
+</head>
+<body>
+<div class="cover">
+  <div>
+    <div class="wm">CrewLog</div>
+    <div class="sub">Bộ màn hình iPhone hoàn chỉnh</div>
+    <div class="meta">
+      Prototype bấm thử được · iPhone 14 Pro Max (430×932)<br>
+      Giao diện tối kiểu NearChat · iOS trước, Android sau<br>
+      97 màn hình · dữ liệu ví dụ<br>
+      Tab: Trang chủ · Sổ bay · Nhập giờ · Ví · Tài khoản<br>
+      21/11/2026 · Asia/Seoul
+    </div>
+  </div>
+  <div class="meta" style="margin-top:0">
+    <b style="color:#fff">Mục lục</b><br>
+    Mở app — 10 màn hình<br>Trang chủ — 1 màn hình<br>Giới hạn giờ bay — 11 màn hình<br>Nhập giờ — 21 màn hình<br>Sổ bay — 11 màn hình<br>In sổ — 9 màn hình<br>Nhập sổ — 4 màn hình<br>eCrew — 4 màn hình<br>Ví bằng cấp — 7 màn hình<br>Lương — 5 màn hình<br>Danh bạ — 2 màn hình<br>Tài khoản — 4 màn hình<br>Sao lưu — 4 màn hình<br>Gói tháng — 3 màn hình<br>Cài đặt — 1 màn hình
+    <div style="margin-top:14px">Mở file <b style="color:#fff">index.html</b> trên Safari (iPhone) để bấm thử toàn bộ luồng.</div>
+  </div>
+  <div class="foot">CrewLog · Tổng duyệt màn hình · Bản prototype HTML, chưa phải app Flutter<div style="float:right">1 / 33</div></div>
+</div>
+<div class="page">
+  <div class="sec-h">Mở app<span>10 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/splash.png" alt="Mở app"><div class="cap">Mở app</div></div><div class="item"><img src="screens/signin.png" alt="Đăng nhập"><div class="cap">Đăng nhập</div></div><div class="item"><img src="screens/signup.png" alt="Đăng ký"><div class="cap">Đăng ký</div></div><div class="item"><img src="screens/forgot.png" alt="Quên mật khẩu"><div class="cap">Quên mật khẩu</div></div>
+  </div>
+  <div class="pgno">2 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Mở app (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/forgot-sent.png" alt="Đã gửi email"><div class="cap">Đã gửi email</div></div><div class="item"><img src="screens/choose-standard.png" alt="Chọn chuẩn sổ bay"><div class="cap">Chọn chuẩn sổ bay</div></div><div class="item"><img src="screens/choose-category.png" alt="Loại tàu bay"><div class="cap">Loại tàu bay</div></div><div class="item"><img src="screens/student-ask.png" alt="Học viên bay?"><div class="cap">Học viên bay?</div></div>
+  </div>
+  <div class="pgno">3 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Mở app (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/student-scan.png" alt="Chụp thẻ học viên"><div class="cap">Chụp thẻ học viên</div></div><div class="item"><img src="screens/student-verified.png" alt="Đã xác nhận học viên"><div class="cap">Đã xác nhận học viên</div></div>
+  </div>
+  <div class="pgno">4 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">Trang chủ<span>1 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/home.png" alt="Trang chủ"><div class="cap">Trang chủ</div></div>
+  </div>
+  <div class="pgno">5 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">Giới hạn giờ bay<span>11 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/ftl-flight-28d.png" alt="Giờ bay 28 ngày"><div class="cap">Giờ bay 28 ngày</div></div><div class="item"><img src="screens/ftl-flight-90d.png" alt="Giờ bay 90 ngày"><div class="cap">Giờ bay 90 ngày</div></div><div class="item"><img src="screens/ftl-flight-12m.png" alt="Giờ bay 12 tháng"><div class="cap">Giờ bay 12 tháng</div></div><div class="item"><img src="screens/ftl-flight-year.png" alt="Giờ bay năm dương lịch"><div class="cap">Giờ bay năm dương lịch</div></div>
+  </div>
+  <div class="pgno">6 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Giới hạn giờ bay (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/ftl-duty-7d.png" alt="Nhiệm vụ 7 ngày"><div class="cap">Nhiệm vụ 7 ngày</div></div><div class="item"><img src="screens/ftl-duty-14d.png" alt="Nhiệm vụ 14 ngày"><div class="cap">Nhiệm vụ 14 ngày</div></div><div class="item"><img src="screens/ftl-duty-28d.png" alt="Nhiệm vụ 28 ngày"><div class="cap">Nhiệm vụ 28 ngày</div></div><div class="item"><img src="screens/ftl-fdp.png" alt="FDP hôm nay"><div class="cap">FDP hôm nay</div></div>
+  </div>
+  <div class="pgno">7 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Giới hạn giờ bay (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/ftl-rest.png" alt="Nghỉ trước nhiệm vụ kế"><div class="cap">Nghỉ trước nhiệm vụ kế</div></div><div class="item"><img src="screens/ftl-daysoff.png" alt="Nghỉ phục hồi trong tháng"><div class="cap">Nghỉ phục hồi trong tháng</div></div><div class="item"><img src="screens/ftl-settings.png" alt="Cài đặt giới hạn"><div class="cap">Cài đặt giới hạn</div></div>
+  </div>
+  <div class="pgno">8 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">Nhập giờ<span>21 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/entry.png" alt="Nhập giờ (trống)"><div class="cap">Nhập giờ (trống)</div></div><div class="item"><img src="screens/entry-filled.png" alt="Nhập giờ đã điền (UTC)"><div class="cap">Nhập giờ đã điền (UTC)</div></div><div class="item"><img src="screens/entry-local.png" alt="Nhập giờ (Giờ VN)"><div class="cap">Nhập giờ (Giờ VN)</div></div><div class="item"><img src="screens/scan.png" alt="Chụp / quét ảnh"><div class="cap">Chụp / quét ảnh</div></div>
+  </div>
+  <div class="pgno">9 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Nhập giờ (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/scan-vision.png" alt="Apple Vision đang đọc"><div class="cap">Apple Vision đang đọc</div></div><div class="item"><img src="screens/scan-result.png" alt="Kết quả đọc offline"><div class="cap">Kết quả đọc offline</div></div><div class="item"><img src="screens/scan-gemini.png" alt="Gemini đọc ô khó"><div class="cap">Gemini đọc ô khó</div></div><div class="item"><img src="screens/gps.png" alt="GPS tự nhận chuyến"><div class="cap">GPS tự nhận chuyến</div></div>
+  </div>
+  <div class="pgno">10 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Nhập giờ (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/conflict.png" alt="Nguồn lệch nhau"><div class="cap">Nguồn lệch nhau</div></div><div class="item"><img src="screens/updated.png" alt="Đã cập nhật khi có mạng"><div class="cap">Đã cập nhật khi có mạng</div></div><div class="item"><img src="screens/crew-picker.png" alt="Chọn tổ bay"><div class="cap">Chọn tổ bay</div></div><div class="item"><img src="screens/entry-scanning.png" alt="Đang đọc ảnh"><div class="cap">Đang đọc ảnh</div></div>
+  </div>
+  <div class="pgno">11 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Nhập giờ (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/entry-route.png" alt="Nhập giờ — chặng và loại"><div class="cap">Nhập giờ — chặng và loại</div></div><div class="item"><img src="screens/entry-details.png" alt="Chi tiết sổ bay"><div class="cap">Chi tiết sổ bay</div></div><div class="item"><img src="screens/entry-sim.png" alt="Chuyến SIM / FSTD"><div class="cap">Chuyến SIM / FSTD</div></div><div class="item"><img src="screens/entry-easa.png" alt="Nhập giờ — EASA"><div class="cap">Nhập giờ — EASA</div></div>
+  </div>
+  <div class="pgno">12 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Nhập giờ (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/entry-faa.png" alt="Nhập giờ — FAA"><div class="cap">Nhập giờ — FAA</div></div><div class="item"><img src="screens/entry-faa-fields.png" alt="Nhập giờ — FAA (ô thêm)"><div class="cap">Nhập giờ — FAA (ô thêm)</div></div><div class="item"><img src="screens/entry-helicopter.png" alt="Nhập giờ — trực thăng"><div class="cap">Nhập giờ — trực thăng</div></div><div class="item"><img src="screens/entry-glider.png" alt="Nhập giờ — tàu lượn"><div class="cap">Nhập giờ — tàu lượn</div></div>
+  </div>
+  <div class="pgno">13 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Nhập giờ (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/entry-glider-fields.png" alt="Nhập giờ — tàu lượn (ô thêm)"><div class="cap">Nhập giờ — tàu lượn (ô thêm)</div></div>
+  </div>
+  <div class="pgno">14 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">Sổ bay<span>11 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/logbook-list.png" alt="Danh sách trang EASA"><div class="cap">Danh sách trang EASA</div></div>
+  </div>
+  <div class="pgno">15 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Sổ bay (tiếp)</div>
+  <div class="item land"><img src="screens/logbook-landscape.png" alt="Trang Jeppesen ngang"><div class="cap">Trang Jeppesen ngang</div></div>
+  <div class="pgno">16 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Sổ bay (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/flight-detail.png" alt="Chi tiết chuyến VJ152"><div class="cap">Chi tiết chuyến VJ152</div></div><div class="item"><img src="screens/signature.png" alt="Ký xác nhận trang 14"><div class="cap">Ký xác nhận trang 14</div></div><div class="item"><img src="screens/switch-standard.png" alt="Đổi chuẩn sổ bay"><div class="cap">Đổi chuẩn sổ bay</div></div><div class="item"><img src="screens/switch-preview.png" alt="Xem trước đổi chuẩn"><div class="cap">Xem trước đổi chuẩn</div></div>
+  </div>
+  <div class="pgno">17 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Sổ bay (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/missing-list.png" alt="Chuyến thiếu dữ liệu"><div class="cap">Chuyến thiếu dữ liệu</div></div><div class="item"><img src="screens/missing-fill.png" alt="Bổ sung dữ liệu"><div class="cap">Bổ sung dữ liệu</div></div><div class="item"><img src="screens/profile-picker-category.png" alt="Loại tàu bay (đổi chuẩn)"><div class="cap">Loại tàu bay (đổi chuẩn)</div></div><div class="item"><img src="screens/uk-night-example.png" alt="Giờ đêm UK / EASA / FAA"><div class="cap">Giờ đêm UK / EASA / FAA</div></div>
+  </div>
+  <div class="pgno">18 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Sổ bay (tiếp)</div>
+  <div class="item land"><img src="screens/faa-logbook-landscape.png" alt="Trang FAA ngang"><div class="cap">Trang FAA ngang</div></div>
+  <div class="pgno">19 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">In sổ<span>9 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/print-setup.png" alt="Cài đặt in"><div class="cap">Cài đặt in</div></div><div class="item"><img src="screens/print-setup-advanced.png" alt="Cài đặt in (Nâng cao)"><div class="cap">Cài đặt in (Nâng cao)</div></div><div class="item"><img src="screens/print-rows-info.png" alt="Nguồn số dòng"><div class="cap">Nguồn số dòng</div></div><div class="item"><img src="screens/print-preview.png" alt="Xem trước trang in"><div class="cap">Xem trước trang in</div></div>
+  </div>
+  <div class="pgno">20 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">In sổ (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/print-share.png" alt="In / Chia sẻ"><div class="cap">In / Chia sẻ</div></div><div class="item"><img src="screens/cover-front.png" alt="Bìa trước"><div class="cap">Bìa trước</div></div><div class="item"><img src="screens/cover-spine.png" alt="Gáy sổ"><div class="cap">Gáy sổ</div></div><div class="item"><img src="screens/cover-back.png" alt="Bìa sau"><div class="cap">Bìa sau</div></div>
+  </div>
+  <div class="pgno">21 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">In sổ (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/cover-split.png" alt="Chia Book 1 / Book 2"><div class="cap">Chia Book 1 / Book 2</div></div>
+  </div>
+  <div class="pgno">22 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">Nhập sổ<span>4 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/import-source.png" alt="Chọn nguồn nhập"><div class="cap">Chọn nguồn nhập</div></div><div class="item"><img src="screens/import-map.png" alt="Ghép cột"><div class="cap">Ghép cột</div></div><div class="item"><img src="screens/import-check.png" alt="Kiểm trước khi nhập"><div class="cap">Kiểm trước khi nhập</div></div><div class="item"><img src="screens/import-done.png" alt="Đã nhập"><div class="cap">Đã nhập</div></div>
+  </div>
+  <div class="pgno">23 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">eCrew<span>4 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/ecrew-login.png" alt="Đăng nhập eCrew"><div class="cap">Đăng nhập eCrew</div></div><div class="item"><img src="screens/ecrew-faceid.png" alt="Face ID / Keychain"><div class="cap">Face ID / Keychain</div></div><div class="item"><img src="screens/ecrew-roster.png" alt="Lịch bay eCrew"><div class="cap">Lịch bay eCrew</div></div><div class="item"><img src="screens/ecrew-sync.png" alt="Duyệt đồng bộ"><div class="cap">Duyệt đồng bộ</div></div>
+  </div>
+  <div class="pgno">24 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">Ví bằng cấp<span>7 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/wallet.png" alt="Ví bằng cấp"><div class="cap">Ví bằng cấp</div></div><div class="item"><img src="screens/wallet-detail.png" alt="Chi tiết giấy tờ"><div class="cap">Chi tiết giấy tờ</div></div><div class="item"><img src="screens/wallet-present.png" alt="Xuất trình toàn màn hình"><div class="cap">Xuất trình toàn màn hình</div></div><div class="item"><img src="screens/wallet-lock.png" alt="Mở ví bằng Face ID"><div class="cap">Mở ví bằng Face ID</div></div>
+  </div>
+  <div class="pgno">25 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Ví bằng cấp (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/wallet-add.png" alt="Thêm giấy tờ"><div class="cap">Thêm giấy tờ</div></div><div class="item"><img src="screens/wallet-scan.png" alt="Chụp giấy tờ"><div class="cap">Chụp giấy tờ</div></div><div class="item"><img src="screens/wallet-scan-result.png" alt="Xác nhận giấy tờ"><div class="cap">Xác nhận giấy tờ</div></div>
+  </div>
+  <div class="pgno">26 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">Lương<span>5 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/salary.png" alt="Lương tháng"><div class="cap">Lương tháng</div></div><div class="item"><img src="screens/contract-scan.png" alt="Chụp hợp đồng"><div class="cap">Chụp hợp đồng</div></div><div class="item"><img src="screens/contract-terms.png" alt="Xác nhận điều khoản"><div class="cap">Xác nhận điều khoản</div></div><div class="item"><img src="screens/salary-compare.png" alt="So với thực nhận"><div class="cap">So với thực nhận</div></div>
+  </div>
+  <div class="pgno">27 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-cont">Lương (tiếp)</div>
+  <div class="grid">
+    <div class="item"><img src="screens/salary-report.png" alt="Báo cáo PDF"><div class="cap">Báo cáo PDF</div></div>
+  </div>
+  <div class="pgno">28 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">Danh bạ<span>2 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/contacts.png" alt="Danh bạ tổ bay"><div class="cap">Danh bạ tổ bay</div></div><div class="item"><img src="screens/contact-detail.png" alt="Chi tiết thành viên"><div class="cap">Chi tiết thành viên</div></div>
+  </div>
+  <div class="pgno">29 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">Tài khoản<span>4 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/account.png" alt="Tài khoản"><div class="cap">Tài khoản</div></div><div class="item"><img src="screens/change-password.png" alt="Đổi mật khẩu"><div class="cap">Đổi mật khẩu</div></div><div class="item"><img src="screens/logout-confirm.png" alt="Đăng xuất"><div class="cap">Đăng xuất</div></div><div class="item"><img src="screens/delete-confirm.png" alt="Xoá tài khoản"><div class="cap">Xoá tài khoản</div></div>
+  </div>
+  <div class="pgno">30 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">Sao lưu<span>4 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/backup.png" alt="Sao lưu đám mây"><div class="cap">Sao lưu đám mây</div></div><div class="item"><img src="screens/backup-key.png" alt="Khoá khôi phục"><div class="cap">Khoá khôi phục</div></div><div class="item"><img src="screens/backup-history.png" alt="Lịch sử 30 ngày"><div class="cap">Lịch sử 30 ngày</div></div><div class="item"><img src="screens/backup-restore.png" alt="Khôi phục"><div class="cap">Khôi phục</div></div>
+  </div>
+  <div class="pgno">31 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">Gói tháng<span>3 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/plans.png" alt="Gói tháng"><div class="cap">Gói tháng</div></div><div class="item"><img src="screens/plans-pending.png" alt="Chờ duyệt giá"><div class="cap">Chờ duyệt giá</div></div><div class="item"><img src="screens/plans-restore.png" alt="Khôi phục giao dịch"><div class="cap">Khôi phục giao dịch</div></div>
+  </div>
+  <div class="pgno">32 / 33</div>
+</div>
+<div class="page">
+  <div class="sec-h">Cài đặt<span>1 màn hình</span></div>
+  <div class="grid">
+    <div class="item"><img src="screens/settings.png" alt="Cài đặt"><div class="cap">Cài đặt</div></div>
+  </div>
+  <div class="pgno">33 / 33</div>
+</div>
+</body>
+</html>
