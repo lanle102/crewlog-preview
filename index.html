@@ -4015,7 +4015,7 @@ Object.assign(window.APPROVED_SNIPS, {
       <div class="sec-label">Gói</div>
       ${card(`
         <div class="rows">
-          ${row({ lab: "Gói tháng", val: "Giá: chờ anh duyệt", go: "plans", accent: true })}
+          ${row({ lab: "Gói tháng", val: "7,99 USD / 249.000đ", go: "plans", accent: true })}
         </div>
       `, "pad-s")}
       <div class="sec-label">Cài đặt</div>
@@ -4126,8 +4126,8 @@ Object.assign(window.APPROVED_SNIPS, {
         <div class="hrow spread">
           <div>
             <div class="fs17 fw6">Gói tháng</div>
-            <div class="fs20 fw7 accent mt4">Giá: chờ anh duyệt</div>
-            <div class="row-sub mt6">Thanh toán qua App Store · RevenueCat</div>
+            <div class="fs20 fw7 accent mt4">7,99 USD / 249.000đ</div>
+            <div class="row-sub mt6">Đã duyệt 27/11/2026 · Thanh toán qua App Store · RevenueCat</div>
           </div>
         </div>
         <div class="mt10">${btn("Đăng ký gói tháng", { go: "plans-pending", cls: "sm" })}</div>
@@ -4142,14 +4142,14 @@ Object.assign(window.APPROVED_SNIPS, {
     </div>`);
 
 
-  def("plans-pending", { section: "Gói tháng", title: "Chờ duyệt giá", tab: "account" }, () => `
+  def("plans-pending", { section: "Gói tháng", title: "Đăng ký gói tháng", tab: "account" }, () => `
     ${navBar("Gói tháng")}
     <div class="content">
-      ${note(`<div><b>Giá: chờ anh duyệt.</b> Nút đăng ký đã được móc, nhưng chưa mở thanh toán và không ghi giá tạm.</div>`, "info")}
+      ${note(`<div><b>Đã duyệt 27/11/2026:</b> 7,99 USD / 249.000đ mỗi tháng. Thanh toán qua App Store · RevenueCat chưa gắn trên bản prototype này. Học viên vẫn miễn phí 250 giờ đầu.</div>`, "info")}
       ${card(`
         <div class="fs17 fw6">Gói tháng</div>
-        <div class="fs20 fw7 accent mt6">Giá: chờ anh duyệt</div>
-        <div class="row-sub mt8">Thanh toán sẽ qua App Store · RevenueCat khi anh chốt giá. Học viên bay vẫn miễn phí 250 giờ đầu sau khi xác nhận thẻ.</div>
+        <div class="fs20 fw7 accent mt6">7,99 USD / 249.000đ</div>
+        <div class="row-sub mt8">Một giá, đủ tính năng. Thu phí theo tháng, không có gói miễn phí đại trà. Học viên bay miễn phí 250 giờ đầu sau khi xác nhận thẻ, rồi chuyển sang gói này.</div>
       `, "accent")}
       <button class="btn" disabled style="opacity:.45">Chưa mở thanh toán</button>
       ${btn("Quay lại", { go: "plans", cls: "ghost" })}
@@ -4160,7 +4160,7 @@ Object.assign(window.APPROVED_SNIPS, {
     <div class="content">
       ${card(`
         <div class="fs17 fw6">Không tìm thấy giao dịch</div>
-        <div class="row-sub mt8">Không có mục App Store / RevenueCat trên máy này để khôi phục. Khi gói tháng đã có giá, nút này sẽ lấy lại quyền đã mua.</div>
+        <div class="row-sub mt8">Không có mục App Store / RevenueCat trên máy này để khôi phục. Khi đã gắn khoá RevenueCat, nút này sẽ lấy lại quyền đã mua.</div>
       `)}
       ${btn("Đóng", { go: "plans" })}
     </div>`);
